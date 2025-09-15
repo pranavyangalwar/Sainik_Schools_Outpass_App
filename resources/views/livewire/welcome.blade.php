@@ -8,8 +8,7 @@
         <div class="card">
             <div class="card-header">
                 <div class="card-title text-center fw-bolder fs-5" style="line-height:1;">
-                    <img src="https://sainikschoolchandrapur.com/assets/img/logo.png" alt="Logo"
-                        class="img-fluid"><br><bR>
+                    <img src="{{ env(APP_LOGO) }}" alt="{{ env(APP_NAME) }}" class="img-fluid"><br><bR>
                     SAINIK SCHOOL CHANDRAPUR<br>
                     <small>Outpass Management System</small>
                 </div>

@@ -39,7 +39,7 @@ class OutpassPrint extends Component
                                 <div class="card">
                                     <div class="card-body">
                                         <div class="text-center">
-                                            <img src="https://sainikschoolchandrapur.com/assets/img/logo.png" style="height:20px;" />
+                                            <img src="{{ env('APP_LOGO') }}" style="height:20px;" />
                                             <div class="card-title fw-bolder">Sainik School Chandrapur</div>
                                             <div class="card-subtitle mb-2 text-muted fw-semibold">Outpass {{$response->date}}</div>
                                         </div>

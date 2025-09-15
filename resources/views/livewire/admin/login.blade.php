@@ -4,7 +4,12 @@
     <div class="row g-2">
         <div class="col-md-4 offset-md-4">
             <div class="card mt-5">
-                <div class="card-header">Login</div>
+                <div class="card-header">
+                    <div class="card-title text-center">
+                        <img src="{{ env(APP_LOGO) }}" alt="{{ env(APP_NAME) }}" class="img-fluid"><br>
+                        Login
+                    </div>
+                </div>
                 <div class="card-body p-2">
                     @if(session()->has('error'))
                     <div class="alert alert-danger">{{ session('error') }}</div>
